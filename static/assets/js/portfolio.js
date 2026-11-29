@@ -97,6 +97,24 @@
     });
   }
 
+  // Experience links jump to a work entry: show it even when filtered, and open it.
+  const revealWorkCard = (hash) => {
+    const card = hash && document.getElementById(hash.slice(1));
+    if (!card || !card.classList.contains("work-card")) return;
+    if (card.hidden) filters?.querySelector('[data-filter="all"]')?.click();
+    const detail = card.querySelector("details");
+    if (detail) detail.open = true;
+    card.classList.remove("is-targeted");
+    void card.offsetWidth;
+    card.classList.add("is-targeted");
+  };
+  document.addEventListener("click", (event) => {
+    const link = event.target.closest('a[href^="#work-"]');
+    if (link) revealWorkCard(link.hash);
+  });
+  window.addEventListener("hashchange", () => revealWorkCard(location.hash));
+  revealWorkCard(location.hash);
+
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   if ("IntersectionObserver" in window) {
     const entranceObserver = new IntersectionObserver(
@@ -133,7 +151,7 @@
       const section = document.querySelector(link.hash);
       if (section) sectionObserver.observe(section);
     });
-    const hero = document.querySelector("#top");
+    const hero = document.querySelector("#about");
     if (hero) sectionObserver.observe(hero);
   }
 

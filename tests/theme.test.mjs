@@ -79,7 +79,7 @@ function page({
 test("theme is applied before DOM readiness and controls initialize later", () => {
   const state = page({ dark: true, loading: true });
   assert.equal(state.root.dataset.theme, "dark");
-  assert.equal(state.meta.content, "#151c18");
+  assert.equal(state.meta.content, "#0c0c0e");
   assert.equal(state.button.hidden, true);
   state.documentEvents.DOMContentLoaded();
   assert.equal(state.button.hidden, false);
@@ -109,7 +109,7 @@ test("toggle saves the preference and synchronizes its accessible state", () => 
   assert.equal(revisit.root.dataset.theme, "dark");
   revisit.button.click();
   assert.equal(revisit.storage.get(key), "light");
-  assert.equal(revisit.meta.content, "#f6f5ef");
+  assert.equal(revisit.meta.content, "#fafaf9");
   assert.equal(revisit.button.attributes["aria-pressed"], "false");
 });
 
@@ -194,17 +194,12 @@ test("dark text colors meet WCAG AA normal-text contrast on their surfaces", () 
   const pairs = [
     ["--ink", "--paper"],
     ["--muted", "--paper"],
-    ["--green", "--paper"],
-    ["--ink", "--feedback-surface"],
-    ["--mobile-ink", "--mobile-surface"],
-    ["--lifecycle-ink", "--lifecycle-surface"],
-    ["--signal-ink", "--signal-surface"],
-    ["--lab-ink", "--lab-surface"],
-    ["--muted", "--experience-surface"],
-    ["--badge-ink", "--badge-surface"],
-    ["--muted", "--about-surface"],
+    ["--accent", "--paper"],
+    ["--ink", "--surface"],
+    ["--muted", "--surface"],
+    ["--muted", "--soft"],
+    ["--accent", "--accent-soft"],
     ["--muted", "--resume-surface"],
-    ["--diagram-label", "--hero-surface"],
   ];
   for (const [foreground, background] of pairs)
     assert.ok(

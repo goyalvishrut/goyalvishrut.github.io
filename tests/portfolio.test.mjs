@@ -55,12 +55,12 @@ for (const page of pages) {
 
 test("work controls preserve a readable, no-JavaScript baseline", async () => {
   const html = await readFile(resolve(root, "index.html"), "utf8");
-  assert.equal([...html.matchAll(/class="work-card"/g)].length, 6);
+  assert.equal([...html.matchAll(/class="work-card"/g)].length, 7);
   assert.equal([...html.matchAll(/class="personal-project"/g)].length, 6);
   assert.match(html, /class="work-filters"[^>]*hidden/);
   assert.match(html, /class="menu-toggle"[^>]*hidden/);
   assert.doesNotMatch(html, /class="work-card"[^>]*hidden/);
-  assert.equal([...html.matchAll(/class="work-detail"/g)].length, 6);
+  assert.equal([...html.matchAll(/class="work-detail"/g)].length, 7);
   const css = await readFile(
     resolve(root, "static/assets/css/portfolio.css"),
     "utf8",

@@ -21,7 +21,7 @@
     root.dataset.theme = theme;
     document
       .querySelector('meta[name="theme-color"]')
-      ?.setAttribute("content", theme === "dark" ? "#151c18" : "#f6f5ef");
+      ?.setAttribute("content", theme === "dark" ? "#0c0c0e" : "#fafaf9");
     for (const button of controls) {
       button.setAttribute("aria-pressed", String(theme === "dark"));
       button.title = `Switch to ${theme === "dark" ? "light" : "dark"} mode`;
