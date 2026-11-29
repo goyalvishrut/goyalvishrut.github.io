@@ -552,8 +552,29 @@ strong {
   font-family: var(--mono);
   font-size: 12px;
 }
-.work-list {
-  border-top: 1px solid var(--line);
+.work-group + .work-group {
+  margin-top: 56px;
+}
+.work-group-title {
+  margin: 0;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--line);
+  font-size: 15px;
+  font-weight: 600;
+}
+.work-group-title span {
+  color: var(--muted);
+  font-weight: 400;
+}
+.work-jump {
+  display: inline-flex;
+  gap: 6px;
+  margin-left: 4px;
+  color: var(--accent);
+  font-weight: 500;
+}
+.work-jump:hover {
+  text-decoration: underline;
 }
 .work-card {
   border-bottom: 1px solid var(--line);

@@ -89,6 +89,9 @@
           !card.dataset.category.split(" ").includes(filter);
         if (!card.hidden) visible += 1;
       }
+      for (const group of document.querySelectorAll(".work-group")) {
+        group.hidden = !group.querySelector(".work-card:not([hidden])");
+      }
       const label =
         filter === "all"
           ? "selected work areas"

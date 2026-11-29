@@ -165,12 +165,21 @@
           <h2 class="eyebrow" id="develop-title">What I develop</h2>
           <div class="develop-grid">
             <article class="develop-card">
-              <span class="develop-icon" aria-hidden="true">⌘</span>
-              <h3>Developer platforms</h3>
+              <span class="develop-icon" aria-hidden="true">▢</span>
+              <h3>Mobile products</h3>
               <p>
-                Gradle build performance, CI/CD pipelines, and code-quality
-                tooling that help hundreds of engineers ship a large Android
-                app.
+                Android apps in Kotlin: real-time market data, reusable UI
+                components, and end-to-end trading and compliance flows.
+              </p>
+              <p class="develop-stack">Android · Kotlin · Jetpack Compose · KMP</p>
+            </article>
+            <article class="develop-card">
+              <span class="develop-icon" aria-hidden="true">⌘</span>
+              <h3>Mobile &amp; developer platforms</h3>
+              <p>
+                Gradle build performance, CI/CD pipelines, Gradle plugins, and
+                code-quality tooling that help hundreds of engineers ship a
+                large Android app.
               </p>
               <p class="develop-stack">Gradle · GitLab CI · Develocity</p>
             </article>
@@ -178,20 +187,11 @@
               <span class="develop-icon" aria-hidden="true">{ }</span>
               <h3>Backend services &amp; tools</h3>
               <p>
-                Java and Python services: short-lived CI credentials,
-                reporting, and MCP servers that put build data in reach of AI
-                agents.
+                Services and tools in Kotlin with Ktor, plus Java and Python
+                where the platform needs them: CI credentials, reporting, and
+                MCP servers for build data.
               </p>
-              <p class="develop-stack">Java 21 · Dropwizard · Python</p>
-            </article>
-            <article class="develop-card">
-              <span class="develop-icon" aria-hidden="true">▢</span>
-              <h3>Mobile products</h3>
-              <p>
-                Android experiences in Kotlin: real-time market data, reusable
-                UI components, and end-to-end order flows.
-              </p>
-              <p class="develop-stack">Android · Kotlin · KMP</p>
+              <p class="develop-stack">Kotlin · Ktor · Java · Python</p>
             </article>
           </div>
         </div>
@@ -245,8 +245,8 @@
           <div class="toolkit-group">
             <h3>Products &amp; mobile</h3>
             <p>
-              Kotlin · Android · Java · Coroutines · Room · Retrofit · Firebase
-              · Kotlin Multiplatform
+              Kotlin · Android · Jetpack Compose · Coroutines · Room · Retrofit
+              · Firebase · Kotlin Multiplatform · Java
             </p>
           </div>
           <div class="toolkit-group">
@@ -259,8 +259,8 @@
           <div class="toolkit-group">
             <h3>Services &amp; data</h3>
             <p>
-              Java 21 · Python · Flask · Dropwizard · SQL · MySQL · MCP · Azure
-              · Informatica · TensorFlow
+              Kotlin · Ktor · Python · Java · Dropwizard · Flask · SQL · MySQL
+              · MCP · Azure · Informatica · TensorFlow
             </p>
           </div>
         </div>
@@ -353,13 +353,23 @@
               </p>
               <ul class="role-links">
                 <li>
-                  <a href="#work-upstox">Built tick-by-tick experiences and reusable animated
-                  components for TBT V2. <span aria-hidden="true">→</span></a>
+                  <a href="#work-tbt">Built the mobile tick-by-tick engine and
+                    reusable TBT V2 components, reaching 1M+ users.
+                    <span aria-hidden="true">→</span></a>
                 </li>
                 <li>
-                  <a href="#work-upstox">Led Basket Orders and Sensibull
-                    integration; delivered Smart Orders, modular GTT flows, and
-                    MTM alerts. <span aria-hidden="true">→</span></a>
+                  <a href="#work-basket">Led Basket Orders end to end, including
+                    the Sensibull integration.
+                    <span aria-hidden="true">→</span></a>
+                </li>
+                <li>
+                  <a href="#work-gtt">Led GTT Smart Orders and rebuilt GTT as a
+                    modular framework. <span aria-hidden="true">→</span></a>
+                </li>
+                <li>
+                  <a href="#work-edis">Built the end-to-end e-DIS flow for
+                    authorising sales with CDSL.
+                    <span aria-hidden="true">→</span></a>
                 </li>
               </ul>
               <div class="role-progression">
@@ -371,6 +381,9 @@
                   the market-data v1-to-v2 transition. Implemented GTT
                   triggering and resolved production issues across holdings,
                   orders, and positions.
+                  <a class="work-jump" href="#work-upstox"
+                    >See the everyday-app work <span aria-hidden="true">→</span></a
+                  >
                 </p>
               </div>
               <div class="role-progression">
@@ -456,7 +469,7 @@
             hidden
           >
             <button type="button" data-filter="all" aria-pressed="true">
-              All <span>07</span></button
+              All <span>11</span></button
             ><button type="button" data-filter="platform" aria-pressed="false">
               Platforms</button
             ><button type="button" data-filter="mobile" aria-pressed="false">
@@ -475,11 +488,13 @@
             role="status"
             aria-live="polite"
           >
-            7 selected work areas
+            11 selected work areas
           </p>
         </div>
 
         <div class="work-list">
+          <div class="work-group" aria-label="PhonePe work">
+            <p class="work-group-title">PhonePe <span>· App Platform · 2025 — now</span></p>
           <article class="work-card" id="work-presubmit" data-category="platform">
             <div class="work-head">
               <span class="work-index" aria-hidden="true">01</span>
@@ -780,16 +795,190 @@
             </details>
           </article>
 
-          <article class="work-card" id="work-upstox" data-category="mobile">
+          </div>
+          <div class="work-group" aria-label="Upstox work">
+            <p class="work-group-title">Upstox <span>· Android · 2022 — 2025</span></p>
+          <article class="work-card" id="work-tbt" data-category="mobile">
             <div class="work-head">
               <span class="work-index" aria-hidden="true">07</span>
               <div class="work-main">
-                <p class="card-kicker">Upstox · Android</p>
-                <h3>Complex markets. Considered interfaces.</h3>
+                <p class="card-kicker">Upstox · Real-time data</p>
+                <h3>Tick by Tick: every trade, as it happens.</h3>
                 <p>
-                  Real-time market data, expressive UI components, and
-                  end-to-end order flows built with product, design, and backend
-                  teams.
+                  Upstox’s TBT engine streams every single trade instead of
+                  periodic snapshots. I built the mobile engine and the
+                  components that turn that firehose into something a trader
+                  can read at a glance.
+                </p>
+              </div>
+              <p class="work-metric">
+                <strong>1M+ users</strong
+                ><span>reached by the TBT components I built</span>
+              </p>
+            </div>
+            <details class="work-detail">
+              <summary>
+                Details <span class="summary-icon" aria-hidden="true">+</span>
+              </summary>
+              <div class="detail-body">
+                <ul>
+                  <li>
+                    Developed the mobile tick-by-tick engine that handles a
+                    continuous stream of real-time trades, rather than the
+                    usual few-times-a-second market snapshot.
+                  </li>
+                  <li>
+                    Built reusable, high-performance TBT V2 components: the
+                    price ruler, progress indicators, and multi-state
+                    order-status views.
+                  </li>
+                </ul>
+                <p class="work-stack">
+                  Android · Kotlin · Coroutines · Real-time streaming · Custom
+                  views
+                </p>
+              </div>
+            </details>
+          </article>
+
+          <article class="work-card" id="work-basket" data-category="mobile">
+            <div class="work-head">
+              <span class="work-index" aria-hidden="true">08</span>
+              <div class="work-main">
+                <p class="card-kicker">Upstox · Trading</p>
+                <h3>Basket Orders: many orders, one tap.</h3>
+                <p>
+                  Baskets let traders group buy and sell orders across stocks,
+                  futures, and options, then place them together. I led the
+                  feature on Android.
+                </p>
+              </div>
+              <p class="work-metric">
+                <strong>Up to 20</strong
+                ><span>orders placed together in one basket</span>
+              </p>
+            </div>
+            <details class="work-detail">
+              <summary>
+                Details <span class="summary-icon" aria-hidden="true">+</span>
+              </summary>
+              <div class="detail-body">
+                <ul>
+                  <li>
+                    Led Basket Orders development across the full lifecycle:
+                    create, edit, clone, and delete, with the APIs and UI behind
+                    each.
+                  </li>
+                  <li>
+                    Built the payload-driven Sensibull integration, so an
+                    options strategy built in Sensibull arrives in Upstox as a
+                    ready-to-place basket.
+                  </li>
+                </ul>
+                <p class="work-stack">
+                  Android · Kotlin · REST APIs · Partner integration
+                </p>
+              </div>
+            </details>
+          </article>
+
+          <article class="work-card" id="work-gtt" data-category="mobile">
+            <div class="work-head">
+              <span class="work-index" aria-hidden="true">09</span>
+              <div class="work-main">
+                <p class="card-kicker">Upstox · Trading</p>
+                <h3>GTT &amp; Smart Orders: orders that wait for the right price.</h3>
+                <p>
+                  A Good Till Triggered order stays active until the market
+                  reaches a trigger price, then fires automatically. I led
+                  Smart Orders end to end and rebuilt GTT to grow.
+                </p>
+              </div>
+              <p class="work-metric">
+                <strong>End to end</strong
+                ><span>led from design to release</span>
+              </p>
+            </div>
+            <details class="work-detail">
+              <summary>
+                Details <span class="summary-icon" aria-hidden="true">+</span>
+              </summary>
+              <div class="detail-body">
+                <ul>
+                  <li>
+                    Led GTT Smart Orders from design to release.
+                  </li>
+                  <li>
+                    Refactored the GTT module into a modular framework, which
+                    made it possible to add single-leg orders and square-off
+                    directly from Positions and Holdings.
+                  </li>
+                  <li>
+                    Implemented GTT triggering in the app earlier, as an SDE I.
+                  </li>
+                </ul>
+                <p class="work-stack">
+                  Android · Kotlin · Modular architecture · Order flows
+                </p>
+              </div>
+            </details>
+          </article>
+
+          <article class="work-card" id="work-edis" data-category="mobile">
+            <div class="work-head">
+              <span class="work-index" aria-hidden="true">10</span>
+              <div class="work-main">
+                <p class="card-kicker">Upstox · Compliance</p>
+                <h3>e-DIS: selling shares, the SEBI way.</h3>
+                <p>
+                  Under SEBI rules, investors without a standing authorisation
+                  must approve each sale with their depository. I built the
+                  end-to-end e-DIS flow that authorises a demat account to
+                  sell.
+                </p>
+              </div>
+              <p class="work-metric">
+                <strong>TPIN + OTP</strong
+                ><span>CDSL authorisation before every sale</span>
+              </p>
+            </div>
+            <details class="work-detail">
+              <summary>
+                Details <span class="summary-icon" aria-hidden="true">+</span>
+              </summary>
+              <div class="detail-body">
+                <ul>
+                  <li>
+                    Implemented the electronic Delivery Instruction Slip flow:
+                    when a user sells holdings, the app walks them through
+                    authorising their DP account with the depository.
+                  </li>
+                  <li>
+                    The user verifies with their CDSL TPIN and a one-time
+                    password, then returns straight to their order.
+                  </li>
+                  <li>
+                    Made a regulatory requirement feel like a short, clear
+                    step in the sell journey instead of a dead end.
+                  </li>
+                </ul>
+                <p class="work-stack">
+                  Android · Kotlin · Depository (CDSL) integration
+                </p>
+              </div>
+            </details>
+          </article>
+
+          <article class="work-card" id="work-upstox" data-category="mobile">
+            <div class="work-head">
+              <span class="work-index" aria-hidden="true">11</span>
+              <div class="work-main">
+                <p class="card-kicker">Upstox · Everyday app</p>
+                <h3>The screens people use every day, made better.</h3>
+                <p>
+                  Alongside the big launches, a steady stream of improvements
+                  to the core app: order entry, accounts, holdings, alerts, and
+                  watchlists.
                 </p>
               </div>
               <p class="work-metric">
@@ -804,21 +993,21 @@
               <div class="detail-body">
                 <ul>
                   <li>
-                    Developed the mobile tick-by-tick engine and reusable TBT V2
-                    ruler, progress, and multi-state order-status components.
+                    Created the Accounts section of the app as part of the app
+                    4.0 accounts migration, along with Funds and Settlements and
+                    segment activation.
                   </li>
                   <li>
-                    Led Basket Orders development across entry, edit, clone, and
-                    deletion, including payload-driven Sensibull integration.
+                    Improved the order entry screen and the Holdings page.
                   </li>
                   <li>
-                    Delivered Smart Orders and modularized GTT flows, including
-                    single-leg orders and square-off from positions and
-                    holdings.
+                    Unified Price and MTM alerts, and added trigger-time
+                    visibility.
                   </li>
                   <li>
-                    Unified Price and MTM alerts, added trigger-time visibility,
-                    and contributed to watchlist and market-data improvements.
+                    Improved watchlist performance and moved market data from v1
+                    to v2; resolved production issues across holdings, orders,
+                    and positions.
                   </li>
                 </ul>
                 <p class="work-stack">
@@ -827,6 +1016,7 @@
               </div>
             </details>
           </article>
+          </div>
         </div>
         <p class="section-note">
           Professional work is described at a high level. Company source code
