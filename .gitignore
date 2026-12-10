@@ -26,3 +26,4 @@ htmlcov/
 *,cover
 # Added by code-review-graph
 .code-review-graph/
+opencode.jsonc
